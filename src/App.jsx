@@ -13,9 +13,9 @@ function App() {
       <Navbar />
       <Hero />
       <SuggestedDestinations />
-      {/* <TopDeals /> */}
-      {/* <PopularCities /> */}
-      {/* <CityListing /> */}
+      <TopDeals />
+      <PopularCities />
+      <CityListing />
       {/* <Newsletter /> */}
       {/* <Footer /> */}
     </div>
