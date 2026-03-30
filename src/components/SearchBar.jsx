@@ -11,8 +11,8 @@ export default function SearchBar() {
   };
 
   return (
-    /* Removed all absolute/fixed positioning — now sits naturally in the flow */
-    <div className="w-full bg-white shadow-xl px-4 py-5 md:py-6">
+    <div className="flex flex-col items-center justify-center relative">
+    <div className="w-full lg:w-[1100px] bg-white shadow-xl px-4 py-5 md:py-6 lg:absolute lg:top-[-40px]">
       <div className="max-w-5xl mx-auto">
         <form onSubmit={handleSearch} className="flex flex-col sm:flex-row gap-3">
           <input
@@ -34,6 +34,7 @@ export default function SearchBar() {
           </button>
         </form>
       </div>
+    </div>
     </div>
   );
 }

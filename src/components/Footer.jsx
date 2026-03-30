@@ -2,7 +2,7 @@ import { footerLinks } from "../data/siteData";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#1a2e4a] text-gray-300 pt-12 pb-6">
+    <footer className="bg-[#ffffff] text-[#29abe2] pt-12 pb-6">
       <div className="max-w-6xl mx-auto px-4">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
 
@@ -12,7 +12,7 @@ export default function Footer() {
               <span className="text-xl font-extrabold text-[#29abe2]">hotels</span>
               <span className="text-xl font-extrabold text-white">.ng</span>
             </a>
-            <p className="text-sm text-gray-400 leading-relaxed mb-4">
+            <p className="text-sm text-[#29abe2] leading-relaxed mb-4">
               Nigeria's leading hotel booking platform. Find and book the best hotels across all 36 states.
             </p>
             <div className="flex gap-4">
@@ -24,11 +24,11 @@ export default function Footer() {
           {/* Link groups */}
           {Object.entries(footerLinks).map(([group, links]) => (
             <div key={group}>
-              <h4 className="text-white font-semibold mb-3 text-sm uppercase tracking-wide">{group}</h4>
+              <h4 className="text-blue-500 font-semibold mb-3 text-sm uppercase tracking-wide">{group}</h4>
               <ul className="space-y-2">
                 {links.map((link) => (
                   <li key={link.label}>
-                    <a href={link.href} className="text-sm text-gray-400 hover:text-white hover:underline transition-colors cursor-pointer">
+                    <a href={link.href} className="text-sm text-[#29abe2] hover:text-blue-500 hover:underline transition-colors cursor-pointer">
                       {link.label}
                     </a>
                   </li>
@@ -41,8 +41,9 @@ export default function Footer() {
         <div className="border-t border-gray-700 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-gray-500">
           <p>© {new Date().getFullYear()} Hotels.ng. All rights reserved.</p>
           <div className="flex gap-4">
-            <a href="https://hotels.ng/privacy" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="https://hotels.ng/terms" className="hover:text-white transition-colors">Terms of Use</a>
+          <span>
+            <p>Certified by: </p>
+          </span>
           </div>
         </div>
       </div>

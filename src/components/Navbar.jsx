@@ -102,8 +102,8 @@ export default function Navbar() {
             </div>
             <div className="relative px-3 border-r border-white/30" ref={phoneRef}>
               <button onClick={() => { closeAll(); setPhoneOpen(!phoneOpen); }}
-                className="flex items-center gap-2 bg-[#084482] text-white px-3 py-1.5 rounded-2xl transition-colors hover:bg-[#063366] text-sm">
-                <img src={caller} alt="caller" className="w-8 h-8 rounded-full object-cover" />
+                className="flex items-center gap-2 bg-[#084482] text-white pr-3  rounded-2xl transition-colors hover:bg-[#063366] text-sm">
+                <img src={caller} alt="caller" className="w-10 h-10 rounded-full object-cover" />
                 <div className="text-left">
                   <p className="text-[10px] opacity-80 leading-none">You can call us to book your hotel</p>
                   <p className="font-bold text-sm leading-tight">+234 814 880 8800</p>
@@ -126,7 +126,7 @@ export default function Navbar() {
             </div>
             <div className="relative px-3 border-r border-white/30" ref={currencyRef}>
               <button onClick={() => { closeAll(); setCurrencyOpen(!currencyOpen); }}
-                className="flex items-center gap-1 text-white px-2 py-1.5 hover:bg-white/20 rounded transition-colors text-sm font-semibold">
+                className="flex items-center gap-1 text-white px-2 py-1.5  rounded transition-colors text-sm font-semibold">
                 <span className="text-lg">🇳🇬</span>
                 <span>{selectedCurrency.symbol}</span>
                 <ChevronDown open={currencyOpen} />
@@ -146,7 +146,7 @@ export default function Navbar() {
             </div>
             <div className="relative px-3" ref={accountRef}>
               <button onClick={() => { closeAll(); setAccountOpen(!accountOpen); }}
-                className="flex items-center gap-1.5 text-white px-2 py-1.5 hover:bg-white/20 rounded transition-colors text-sm">
+                className="flex items-center gap-1.5 text-white px-2 py-1.5  rounded transition-colors text-sm">
                 <svg viewBox="0 0 24 24" className="w-6 h-6 fill-white">
                   <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
                 </svg>

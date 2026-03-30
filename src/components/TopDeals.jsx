@@ -5,13 +5,13 @@ function DealCard({ deal }) {
   return (
     <a
       href={deal.href}
-      className="block bg-white overflow-hidden border border-gray-200 hover:shadow-lg hover:-translate-y-1 transition-all duration-200 cursor-pointer group"
+      className="block bg-white overflow-hidden border border-gray-200    transition-all duration-200 cursor-pointer group"
     >
       <div className="relative overflow-hidden">
         <img
           src={deal.img}
           alt={deal.name}
-          className="w-full h-44 object-cover transition-transform duration-300 group-hover:scale-105"
+          className="w-full h-44 object-cover transition-transform duration-300 "
           onError={(e) => { e.target.src = "https://placehold.co/562x422/e2e8f0/94a3b8?text=Hotel"; }}
         />
         <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300" />
@@ -19,7 +19,7 @@ function DealCard({ deal }) {
           Up to {deal.discount} off
         </span>
       </div>
-      <div className="p-4 border-t border-gray-200">
+      <div className="p-4 border border-gray-500  ">
         <h3 className="font-semibold text-gray-800 text-sm line-clamp-1">{deal.name}</h3>
         <p className="text-gray-500 text-xs mt-1">{deal.city}, {deal.state}</p>
       </div>
