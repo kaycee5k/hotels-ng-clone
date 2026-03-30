@@ -6,18 +6,20 @@ import PopularCities from "./components/PopularCities";
 import CityListing from "./components/CityListing";
 import Newsletter from "./components/Newsletter";
 import Footer from "./components/Footer";
+import GetApp from "./components/GetApp";
 
 function App() {
   return (
-      <div className="min-h-screen font-sans bg-white">
+    <div className="min-h-screen font-sans bg-white">
       <Navbar />
       <Hero />
       <SuggestedDestinations />
       <TopDeals />
       <PopularCities />
       <CityListing />
-      {/* <Newsletter /> */}
-      {/* <Footer /> */}
+      <Newsletter />
+      <GetApp />
+      <Footer />
     </div>
   );
 }

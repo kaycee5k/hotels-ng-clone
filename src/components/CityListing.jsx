@@ -3,7 +3,7 @@ import Dash from "./Dash"
 
 export default function CityListing() {
   return (
-    <section className="bg-gray-50 py-12">
+    <section className="bg-white py-12">
       <div className="max-w-7xl mx-auto px-4 flex flex-col items-center justify-center">
         <h2 className="text-2xl font-bold text-gray-800 mb-1 text-center">
           Which City Do You Want To Book A Hotel?
