@@ -1,10 +1,10 @@
-import SearchBar from "./SearchBar";
+// import SearchBar from "./SearchBar";
 import heroBg from "../assets/images/v7-homepage1.jpg";
 
 export default function Hero() {
   return (
     <section
-      className="relative bg-cover bg-center  h-[80vh] flex flex-col items-center justify-center"
+      className="relative bg-cover bg-center  h-[50vh] flex flex-col items-center justify-center"
       style={{ backgroundImage: `url(${heroBg})` }}
     >
       <div className="absolute inset-0 bg-black/55" />
@@ -19,7 +19,7 @@ export default function Hero() {
           Nigeria
         </p>
       </div>
-      <SearchBar />
+      {/* <SearchBar /> */}
     </section>
   );
 }

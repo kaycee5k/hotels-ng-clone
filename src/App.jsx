@@ -7,12 +7,14 @@ import CityListing from "./components/CityListing";
 import Newsletter from "./components/Newsletter";
 import Footer from "./components/Footer";
 import GetApp from "./components/GetApp";
+import SearchBar from "./components/SearchBar"
 
 function App() {
   return (
-    <div className="min-h-screen font-sans bg-white">
+    <div className="min-h-screen font-sans bg-white overflow-x-hidden">
       <Navbar />
       <Hero />
+      <SearchBar/>
       <SuggestedDestinations />
       <TopDeals />
       <PopularCities />
