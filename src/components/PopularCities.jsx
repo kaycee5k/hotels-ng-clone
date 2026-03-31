@@ -15,16 +15,13 @@ function CityCard({ city }) {
         }}
       />
 
-      {/* Gradient overlay — darkens more on hover */}
       <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent group-hover:from-black/80 transition-all duration-300" />
 
-      {/* Content — slides UP on hover to make room for the button */}
       <div className="absolute inset-0 flex flex-col items-center justify-center text-white text-center p-4 transition-all duration-300 group-hover:-translate-y-4">
         <span className="text-2xl font-extrabold">{city.count}</span>
         <h3 className="text-lg font-bold">{city.name} Hotels</h3>
       </div>
 
-      {/* Button — slides UP into view from below on hover */}
       <div className="absolute bottom-0 left-0 right-0 flex justify-center pb-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
         <span className="border border-white text-white text-sm font-semibold px-5 py-2 rounded bg-black/20 backdrop-blur-sm whitespace-nowrap hover:bg-blue-400 hover:border-blue-400 transition duration-500 ease-in-out">
           Book Hotels in {city.name}
