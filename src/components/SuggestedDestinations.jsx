@@ -14,15 +14,14 @@ export default function SuggestedDestinations() {
         <Dash />
       </div>
 
-      {/* Removed w-[1100px] — now fully fluid */}
       <div className="w-full max-w-6xl grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
         {destinations.map((dest) => (
           <a
             key={dest.name}
             href={dest.href}
-            className="block bg-white hover:bg-[#00aeff] border-2 border-[#00aeff] rounded-lg p-3 text-center hover:shadow-md transition-all cursor-pointer group"
+            className="block bg-white hover:bg-[#00aeff] border-2 border-[#00aeff] rounded-lg p-3 text-center hover:shadow-md  cursor-pointer group transition duration-500 ease-in-out"
           >
-            <h3 className="font-bold text-[#00aeff] group-hover:text-white transition-colors text-sm md:text-base">
+            <h3 className="font-bold text-[#00aeff] group-hover:text-white text-sm md:text-base transition duration-500 ease-in-out">
               Hotels in {dest.name}
             </h3>
             <p className="text-gray-500 group-hover:text-white/80 text-xs mt-1">{dest.count} hotels</p>

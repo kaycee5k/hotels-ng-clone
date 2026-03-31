@@ -12,7 +12,6 @@ export default function CityListing() {
           13,728 hotels in 1,483 cities / towns in Nigeria
         </p>
         <Dash />
-        {/* Removed w-[1100px] — responsive grid */}
         <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-5">
           {states.map((state) => (
             <div key={state.name}>

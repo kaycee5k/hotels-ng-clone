@@ -87,7 +87,6 @@ export default function Navbar() {
       <nav className="bg-[#29abe2] sticky top-0 z-50 shadow-md w-full">
         <div className="max-w-7xl mx-auto px-4 flex items-center justify-between h-14">
 
-          {/* Logo */}
           <a href="https://hotels.ng" className="text-white text-xl font-bold tracking-tight hover:opacity-90 transition-opacity flex-shrink-0">
             hotels.ng
           </a>
@@ -163,7 +162,6 @@ export default function Navbar() {
             </div>
           </div>
 
-          {/* MOBILE: hamburger only */}
           <button onClick={() => setMobileOpen(true)} className="flex md:hidden text-white p-1.5 hover:bg-white/20 rounded transition-colors" aria-label="Open menu">
             <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
@@ -172,7 +170,6 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {/* MOBILE DRAWER — matches screenshot exactly */}
       {mobileOpen && (
         <div className="fixed inset-0 z-[100] md:hidden">
           {/* Backdrop */}
@@ -191,7 +188,6 @@ export default function Navbar() {
               </button>
             </div>
 
-            {/* Body */}
             <div className="flex-1 overflow-y-auto px-5 py-6 flex flex-col gap-5">
 
               {/* Change Currency */}

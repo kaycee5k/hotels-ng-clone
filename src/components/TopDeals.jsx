@@ -34,7 +34,6 @@ export default function TopDeals() {
         <h2 className="text-2xl font-bold text-gray-800 mb-1 text-center">Today's Top Hotel Deals</h2>
         <p className="text-gray-500 text-sm mb-4 text-center">A selection of the best hotel deals, only available today</p>
         <Dash />
-        {/* Removed w-[1100px] */}
         <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {topDeals.map((deal) => (
             <DealCard key={deal.name} deal={deal} />
